@@ -17,6 +17,11 @@ return new class extends Migration
             $table->string('email')->unique();
             $table->timestamp('email_verified_at')->nullable();
             $table->string('password');
+            $table->enum('role', ['admin', 'donor', 'volunteer'])->default('donor');
+            $table->text('bio')->nullable();
+            $table->string('phone')->nullable();
+            $table->string('avatar_url')->nullable();
+            $table->boolean('is_active')->default(true);
             $table->rememberToken();
             $table->timestamps();
         });
