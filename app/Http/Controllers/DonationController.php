@@ -2,7 +2,7 @@
 
 namespace App\Http\Controllers;
 
-use App\DonationService;
+use App\Services\DonationService;
 use App\Models\Donation;
 use Illuminate\Http\Request;
 use Illuminate\Http\JsonResponse;

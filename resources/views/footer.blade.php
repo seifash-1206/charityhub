@@ -8,7 +8,7 @@
             <div>
                 <h4 class="text-white font-bold mb-4">Platform</h4>
                 <ul class="space-y-2 text-sm">
-                    <li><a href="{{ route('campaigns.index') }}" class="hover:text-white">Campaigns</a></li>
+                    <li><a href="{{ url('/') }}" class="hover:text-white">Campaigns</a></li>
                     <li><a href="#" class="hover:text-white">About Us</a></li>
                     <li><a href="#" class="hover:text-white">Impact Reports</a></li>
                 </ul>

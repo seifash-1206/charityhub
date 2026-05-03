@@ -1,6 +1,6 @@
 <?php
 
-namespace App;
+namespace App\Policies;
 
 use App\Models\Campaign;
 use App\Models\User;
@@ -19,7 +19,7 @@ class CampaignPolicy
 
     public function create(User $user): bool
     {
-        return $user->isDonor() || $user->isAdmin();
+        return $user->isAdmin();
     }
 
     public function update(User $user, Campaign $campaign): bool

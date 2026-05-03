@@ -11,7 +11,7 @@
             <h1 class="text-5xl font-bold mb-6">Make a Real Impact</h1>
             <p class="text-2xl mb-8">Support nonprofits, donate, volunteer, and change lives</p>
             <div class="flex space-x-4 justify-center">
-                <a href="{{ route('campaigns.index') }}" class="px-8 py-3 bg-white text-green-600 font-bold rounded-lg hover:bg-gray-100">
+                <a href="{{ url('/') }}" class="px-8 py-3 bg-white text-green-600 font-bold rounded-lg hover:bg-gray-100">
                     Explore Campaigns
                 </a>
                 @guest
@@ -97,7 +97,7 @@
             </div>
 
             <div class="text-center mt-8">
-                <a href="{{ route('campaigns.index') }}" class="px-8 py-3 bg-green-600 text-white font-bold rounded-lg hover:bg-green-700">
+                <a href="{{ url('/') }}" class="px-8 py-3 bg-green-600 text-white font-bold rounded-lg hover:bg-green-700">
                     View All Campaigns →
                 </a>
             </div>
@@ -139,7 +139,7 @@
                 Get Started Now
             </a>
             @else
-            <a href="{{ route('campaigns.index') }}" class="inline-block px-8 py-3 bg-white text-green-600 font-bold rounded-lg hover:bg-gray-100">
+            <a href="{{ url('/') }}" class="inline-block px-8 py-3 bg-white text-green-600 font-bold rounded-lg hover:bg-gray-100">
                 Explore Campaigns
             </a>
             @endguest

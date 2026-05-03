@@ -1,6 +1,6 @@
 <?php
 
-namespace App;
+namespace App\Policies;
 
 use App\Models\Certificate;
 use App\Models\User;

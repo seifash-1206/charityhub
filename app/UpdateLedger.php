@@ -1,7 +1,8 @@
 <?php
 
-namespace App;
+namespace App\Listeners;
 
+use App\Events\DonationReceived;
 use Illuminate\Contracts\Queue\ShouldQueue;
 
 class UpdateLedger implements ShouldQueue

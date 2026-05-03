@@ -1,7 +1,8 @@
 <?php
 
-namespace App;
+namespace App\Listeners;
 
+use App\Events\DonationReceived;
 use App\Models\Certificate;
 use Illuminate\Contracts\Queue\ShouldQueue;
 

@@ -1,6 +1,6 @@
 <?php
 
-namespace App;
+namespace App\Services;
 
 use Illuminate\Support\Str;
 
@@ -32,5 +32,22 @@ class PaymentService implements PaymentServiceInterface
     public function verifyTransaction(string $transactionId): bool
     {
         return ! empty($transactionId);
+    }
+
+    public function createSubscription(array $data): array
+    {
+        return [
+            'success' => true,
+            'subscription_id' => 'SUB-' . Str::uuid(),
+            'customer_id' => $data['customer_id'] ?? 'CUST-' . Str::uuid(),
+        ];
+    }
+
+    public function cancelSubscription(string $subscriptionId): array
+    {
+        return [
+            'success' => true,
+            'subscription_id' => $subscriptionId,
+        ];
     }
 }

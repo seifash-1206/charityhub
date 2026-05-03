@@ -1,6 +1,6 @@
 <?php
 
-namespace App;
+namespace App\Policies;
 
 use App\Models\ImpactReport;
 use App\Models\User;
@@ -14,12 +14,12 @@ class ImpactReportPolicy
 
     public function view(?User $user, ImpactReport $report): bool
     {
-        return $report->status === 'published' || $user?->isAdmin() ?? false;
+        return $report->status === 'published' || ($user?->isAdmin() ?? false);
     }
 
     public function create(User $user): bool
     {
-        return $user->isAdmin() || $user->isDonor();
+        return $user->isAdmin();
     }
 
     public function update(User $user, ImpactReport $report): bool

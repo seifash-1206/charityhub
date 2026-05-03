@@ -1,6 +1,6 @@
 <?php
 
-namespace App;
+namespace App\Policies;
 
 use App\Models\Donation;
 use App\Models\User;

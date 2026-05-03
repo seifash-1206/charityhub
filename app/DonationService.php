@@ -1,7 +1,9 @@
 <?php
 
-namespace App;
+namespace App\Services;
 
+use App\Events\DonationReceived;
+use App\Models\AuditLog;
 use App\Models\Donation;
 use Illuminate\Support\Str;
 
@@ -56,10 +58,10 @@ class DonationService
         ]);
 
         if ($donation->isCompleted()) {
-            \App\DonationReceived::dispatch($donation);
+            DonationReceived::dispatch($donation);
         }
 
-        \App\Models\AuditLog::log(
+        AuditLog::log(
             action: 'DONATION_INITIATED',
             model: 'Donation',
             modelId: $donation->id,
@@ -84,7 +86,7 @@ class DonationService
         if ($result['success']) {
             $donation->markRefunded();
 
-            \App\Models\AuditLog::log(
+            AuditLog::log(
                 action: 'DONATION_REFUNDED',
                 model: 'Donation',
                 modelId: $donation->id,

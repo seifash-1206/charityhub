@@ -6,7 +6,7 @@
             </a>
 
             <div class="hidden md:flex space-x-8">
-                <a href="{{ route('campaigns.index') }}" class="text-gray-600 hover:text-green-600">Campaigns</a>
+                <a href="{{ url('/') }}" class="text-gray-600 hover:text-green-600">Campaigns</a>
                 <a href="#" class="text-gray-600 hover:text-green-600">About</a>
                 <a href="#" class="text-gray-600 hover:text-green-600">Impact</a>
                 <a href="#" class="text-gray-600 hover:text-green-600">Blog</a>

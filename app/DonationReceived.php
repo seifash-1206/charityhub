@@ -1,6 +1,6 @@
 <?php
 
-namespace App;
+namespace App\Events;
 
 use App\Models\Donation;
 use Illuminate\Broadcasting\InteractsWithSockets;

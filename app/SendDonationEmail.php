@@ -1,8 +1,8 @@
 <?php
 
-namespace App;
+namespace App\Listeners;
 
-use App\Models\Donation;
+use App\Events\DonationReceived;
 use Illuminate\Contracts\Queue\ShouldQueue;
 use Illuminate\Support\Facades\Mail;
 

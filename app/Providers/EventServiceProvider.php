@@ -2,21 +2,24 @@
 
 namespace App\Providers;
 
-use App\DonationReceived;
-use App\GenerateCertificatePDF;
-use App\SendDonationConfirmationEmail;
-use App\UpdateCampaignLedger;
+use App\Events\DonationReceived;
+use App\Listeners\GenerateCertificate;
+use App\Listeners\SendDonationEmail;
+use App\Listeners\UpdateLedger;
 use Illuminate\Foundation\Support\Providers\EventServiceProvider as ServiceProvider;
 
 class EventServiceProvider extends ServiceProvider
 {
     protected $listen = [
         DonationReceived::class => [
-            GenerateCertificatePDF::class,
-            SendDonationConfirmationEmail::class,
-            UpdateCampaignLedger::class,
+            GenerateCertificate::class,
+            SendDonationEmail::class,
+            UpdateLedger::class,
         ],
     ];
 
-    public function boot(): void {}
+    public function boot(): void
+    {
+        //
+    }
 }

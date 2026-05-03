@@ -1,6 +1,6 @@
 <?php
 
-namespace App;
+namespace App\Services;
 
 interface PaymentServiceInterface
 {
@@ -9,4 +9,8 @@ interface PaymentServiceInterface
     public function refund(string $transactionId, float $amount): array;
 
     public function verifyTransaction(string $transactionId): bool;
+
+    public function createSubscription(array $data): array;
+
+    public function cancelSubscription(string $subscriptionId): array;
 }
